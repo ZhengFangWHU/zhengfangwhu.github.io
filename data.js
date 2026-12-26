@@ -1,15 +1,23 @@
 const siteData = {
   name: "Zheng Fang",
-  title: "Trustworthy AI / AI Security",
-  bio: "My research focuses on trustworthy AI, including adversarial attacks and defenses, backdoor attacks, LLM/MLLM security and safety, and agent security.",
+  title: "AI Security Researcher",
+  bio: "At ByteDance, I study the security of AI agents powered by large language models.",
+  interests: "My broader research on trustworthy AI covers adversarial attacks and defenses, backdoors, and the safety of language and multimodal models.",
   links: [
     {
       label: "Google Scholar",
       url: "https://scholar.google.com/citations?user=b_O92vsAAAAJ",
+      icon: "scholar",
       primary: true
     },
     {
+      label: "GitHub",
+      icon: "github",
+      url: "https://github.com/ZhengFangWHU"
+    },
+    {
       label: "Email",
+      icon: "email",
       url: "mailto:zhengfang618@whu.edu.cn"
     }
   ],
@@ -29,20 +37,24 @@ const siteData = {
   ],
   research: [
     {
-      title: "Adversarial Attacks and Defenses",
-      description: "Adversarial attacks against speech models such as automatic speech recognition systems."
+      title: "Agent Security",
+      icon: "agent",
+      description: "Analyzing attack surfaces, testing AI agents, and strengthening their defenses."
+    },
+    {
+      title: "LLM & MLLM Security",
+      icon: "layers",
+      description: "Studying jailbreaks, safety alignment, interpretability, and privacy in language and multimodal models."
+    },
+    {
+      title: "Adversarial Robustness",
+      icon: "wave",
+      description: "Evaluating attacks and defenses for speech models, including automatic speech recognition systems."
     },
     {
       title: "Backdoor Attacks",
-      description: "Backdoor attacks against visual models and speech models."
-    },
-    {
-      title: "LLM/MLLM Security and Safety",
-      description: "Security-related interpretability, jailbreak attacks and safety alignment for LLMs and MLLMs, and privacy issues in LLMs."
-    },
-    {
-      title: "Agent Security",
-      description: "Attack-surface analysis, adversarial testing, offensive security, and security hardening for AI agents."
+      icon: "network",
+      description: "Investigating how hidden triggers affect models that process images, video, and speech."
     }
   ],
   experience: [
@@ -103,7 +115,7 @@ const siteData = {
       detail: "Invited to serve as a reviewer."
     }
   ],
-  publicationsNote: "Publication list based on Google Scholar and CV, updated on June 24, 2026.",
+  publicationsNote: "Publication list last updated June 24, 2026.",
   publications: [
     {
       year: 2026,
