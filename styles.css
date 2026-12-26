@@ -281,7 +281,7 @@ h3 {
 
 .timeline-item {
   display: grid;
-  grid-template-columns: 145px minmax(0, 1fr);
+  grid-template-columns: 10rem minmax(0, 1fr);
   gap: 1rem;
 }
 

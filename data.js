@@ -47,10 +47,16 @@ const siteData = {
   ],
   experience: [
     {
-      date: "Aug. 2025 - Present",
+      date: "Oct. 2026 - Present",
+      title: "LLM Agent Security Researcher",
+      place: "ByteDance",
+      detail: ""
+    },
+    {
+      date: "Aug. 2025 - Sep. 2026",
       title: "Senior Engineer",
       place: "Huawei",
-      detail: "Working on agent security for Huawei's agent products, including offensive security, risk mitigation, and security assessments of OpenClaw; conducting attack-surface analysis, adversarial testing, and security hardening, with more than 10 security issues identified."
+      detail: "Worked on offensive security and risk mitigation for Huawei's AI agents and assessed the security of OpenClaw. Analyzed attack surfaces, conducted adversarial testing, and helped harden agent products. Identified more than 10 security issues."
     },
     {
       date: "Jun. 2024 - Aug. 2024",
@@ -65,6 +71,24 @@ const siteData = {
       title: "Program Committee Member",
       place: "USENIX Security Symposium (USENIX Security), 2027",
       detail: "Invited to serve on the program committee."
+    },
+    {
+      date: "2027",
+      title: "Reviewer",
+      place: "IEEE International Conference on Multimedia and Expo (ICME), 2027",
+      detail: "Invited to serve as a reviewer."
+    },
+    {
+      date: "2027",
+      title: "Reviewer",
+      place: "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2027",
+      detail: "Invited to serve as a reviewer."
+    },
+    {
+      date: "2027",
+      title: "Reviewer",
+      place: "IEEE Signal Processing Letters",
+      detail: "Invited to serve as a reviewer."
     },
     {
       date: "2026",
